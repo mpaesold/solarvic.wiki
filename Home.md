@@ -24,5 +24,6 @@ Power generation using PV panels on schools can generate large savings as the po
     1. Read in configuration of PV installation
     2. Compute daily power output for PV installation based on hourly averages
     1. Estimate monthly production based on daily estimate
+1. Estimate typical consumption for school and non-school days
+1. Calculate difference between supply and demand 
 
-![](file:///C:/Users/Paesold/Downloads/typical_daily_power.png)
